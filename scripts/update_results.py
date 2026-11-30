@@ -1590,6 +1590,15 @@ def calculate(project: dict[str, Any], matches: list[dict[str, Any]]) -> dict[st
         for player, value in project.get("manual_status_overrides", {}).items()
     }
 
+    # Organizer ruling for this edition only: Baysal did not participate.
+    # Preserve the original selections and prices; close his status at zero.
+    if normalize_name(settings.get("tournament_name", "")).removeprefix("fantasy ") == "wdf world darts championship 2026":
+        withdrawn = normalize_name("Kaya Baysal")
+        for player in all_players:
+            if normalize_name(player) == withdrawn:
+                scores[player] = 0
+        manual_status[withdrawn] = True
+
     standings = []
     for participant in project.get("participants", []):
         name = participant.get("name", "")
