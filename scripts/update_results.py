@@ -494,6 +494,63 @@ def parse_pcf_split_brackets(
     return matches
 
 
+def parse_wdf_open_bracket(
+    wikitext: str,
+    players: dict[str, str],
+    winning_legs_by_round: dict[int, int],
+) -> list[dict[str, Any]]:
+    """WDF Open only: 48-player bracket; do not merge women/youth/girls."""
+    section = re.search(r"(?im)^===[ \t]*Open draw[ \t]*===[ \t]*$", wikitext)
+    if not section:
+        raise RuntimeError("WDF: Open draw section not found")
+    block = wikitext[section.end():]
+    end = re.search(r"(?m)^={2,6}[ \t]*[^=\n]+?={2,6}[ \t]*$", block)
+    if end:
+        block = block[:end.start()]
+    head = re.search(r"(?im)^[ \t]*\{\{[ \t]*48TeamBracket\b", block)
+    if not head:
+        raise RuntimeError("WDF: 48TeamBracket not found in Open draw")
+    block = block[head.end():]
+    close = re.search(r"(?m)^[ \t]*\}\}[ \t]*$", block)
+    if not close:
+        raise RuntimeError("WDF: incomplete Open bracket")
+    block = block[:close.start()]
+    pattern = re.compile(r"(?im)^[ \t]*\|[ \t]*RD(\d+)-(team|score)[ \t]*0*(\d+)[ \t]*=[ \t]*([^\r\n]*)$")
+    fields = {(int(m[1]),m[2].lower(),int(m[3])): m[4].strip() for m in pattern.finditer(block)}
+    sizes = (32,32,16,8,4,2)
+    required_sets = (3,3,3,4,5,6)
+    if any(winning_legs_by_round.get(r, target) != target for r,target in enumerate(required_sets,1)):
+        raise RuntimeError("WDF: incorrect winning sets configuration; expected 3,3,3,4,5,6")
+    matches = []
+    occupied = set()
+    for rnd, count in enumerate(sizes,1):
+        if any((rnd,k,n) not in fields for n in range(1,count+1) for k in ('team','score')):
+            raise RuntimeError(f"WDF: incomplete bracket fields in round {rnd}")
+        for slot in range(1,count+1,2):
+            raw = [fields[rnd,'team',n] for n in (slot,slot+1)]
+            names = [clean_wikitext_cell(re.sub(r"\{\{WDFFlag\|", "{{PDCFlag|", v, flags=re.I)) for v in raw]
+            if any(not n or normalize_name(n) in {'tba','tbd','bye'} for n in names):
+                continue
+            a,b = [players.get(normalize_name(n),n) for n in names]
+            scores = [clean_wikitext_cell(fields[rnd,'score',n]) for n in (slot,slot+1)]
+            if not all(re.fullmatch(r"\d{1,2}",v) for v in scores):
+                continue
+            s1,s2 = map(int,scores)
+            target = required_sets[rnd-1]
+            if max(s1,s2)!=target or min(s1,s2)>=target:
+                continue
+            if any(re.search(r"\bavg\s*=",v,re.I) for v in raw) and not all(re.search(r"\bavg\s*=\s*\d+(?:[.,]\d+)?",v,re.I) for v in raw):
+                continue
+            for n in (a,b):
+                key=(rnd,normalize_name(n))
+                if key in occupied:
+                    raise RuntimeError(f"WDF: duplicate player in round {rnd}: {n}")
+                occupied.add(key)
+            winner,loser=(a,b) if s1>s2 else (b,a)
+            matches.append(dict(winner=winner,loser=loser,score=f"{max(s1,s2)}-{min(s1,s2)}",round=rnd))
+    return matches
+
+
 def wikipedia_page_title(url: str) -> str:
     match = re.search(r"/wiki/([^?#]+)", str(url))
     if not match:
@@ -567,6 +624,11 @@ def fetch_wikipedia_matches(
     # Временная диагностика для Czech Darts Open 2026.
     # Она показывает фактический формат страницы в логе GitHub Actions.
     print_wikipedia_diagnostics(wikitext)
+
+    if "wdf world darts championship" in title.casefold():
+        matches = parse_wdf_open_bracket(wikitext, players, winning_legs_by_round)
+        print(f"Wikipedia WDF Open bracket: {len(matches)} completed matches.")
+        return matches
 
     # PCF uses five separate templates whose local RD/slot numbers repeat.
     if "players championship finals" in title.casefold().replace("_", " ") and first_round_matches == 32:
@@ -1494,6 +1556,10 @@ def calculate(project: dict[str, Any], matches: list[dict[str, Any]]) -> dict[st
     )
     if tournament_finished:
         print("DartConnect: полная сетка PC (127/127); все статусы закрыты.")
+    if "wdf world darts championship" in str(settings.get("tournament_name", "")).casefold():
+        counts = {r: sum(m.get("round") == r for m in matches) for r in range(1,7)}
+        tournament_finished = counts == dict(enumerate((16,16,8,4,2,1),1))
+
 
     # Статус "ВЫБЫЛ" ставим только игрокам, для которых найден
     # фактический проигранный матч. Нельзя автоматически считать игрока
