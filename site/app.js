@@ -11,6 +11,9 @@ const archiveSection = document.querySelector("#archiveSection");
 const currentButton = document.querySelector("#currentButton");
 const archiveButton = document.querySelector("#archiveButton");
 const refreshButton = document.querySelector("#refreshButton");
+const paidFilter = document.querySelector("#paidFilter");
+let loadingCurrent = false;
+let navigationVersion = 0;
 
 function formatCost(value) {
   return Number(value || 0).toLocaleString("ru-RU", {
@@ -37,24 +40,32 @@ function renderStandings() {
   const query = searchInput.value.trim().toLocaleLowerCase("ru");
   standingsBody.innerHTML = "";
   const rows = (payload?.standings || []).filter(item =>
-    String(item.name || "").toLocaleLowerCase("ru").includes(query)
+    String(item.name || "").toLocaleLowerCase("ru").includes(query) && (!paidFilter.checked || item.paid === true)
   );
 
+  document.querySelector("#shownCount").textContent = `Показано ${rows.length} из ${(payload?.standings || []).length}`;
   document.querySelector("#empty").classList.toggle("hidden", rows.length !== 0);
 
   rows.forEach(item => {
     const tr = document.createElement("tr");
-    tr.className = "main-row" + (item.rating ? " rating" : "");
+    tr.className = "main-row" + (item.rating ? " rating" : "") + (Number(item.place) <= 3 ? ` podium podium-${Number(item.place)}` : "");
+    const expanded = opened.has(item.name);
+    const rosterCount = (item.players || []).length;
     tr.innerHTML = `
-      <td>${escapeHtml(item.place)}</td>
-      <td><span class="name">${escapeHtml(item.name)}</span>${item.paid === true ? '<span title="Участник платной лиги" aria-label="Участник платной лиги" style="margin-left:7px;color:#facc15;font-weight:800;white-space:nowrap">$</span>' : ''}</td>
+      <td class="rank"><span>${escapeHtml(item.place)}</span></td>
+      <td class="participant"><button type="button" class="participant-toggle" aria-expanded="${expanded}" aria-label="Состав: ${escapeHtml(item.name)}"><span class="chevron" aria-hidden="true">${expanded ? '⌄' : '›'}</span><span class="name">${escapeHtml(item.name)}</span>${item.paid === true ? '<span title="Участник платной лиги" aria-label="Участник платной лиги" class="paid-symbol">$</span>' : ''}</button></td>
       <td class="points">${escapeHtml(item.points)}</td>
-      <td class="alive">${escapeHtml(item.alive)}</td>
+      <td class="alive"><span>${escapeHtml(item.alive)}</span>${rosterCount ? `<span class="alive-total">/${rosterCount}</span><span class="alive-track" aria-hidden="true"><i style="width:${Math.max(0, Math.min(100, Number(item.alive || 0) / rosterCount * 100))}%"></i></span>` : ''}</td>
       <td class="cost">${formatCost(item.cost)}</td>
     `;
     tr.addEventListener("click", () => {
       opened.has(item.name) ? opened.delete(item.name) : opened.add(item.name);
+      const hadFocus = document.activeElement === tr.querySelector(".participant-toggle");
       renderStandings();
+      if (hadFocus) {
+        const next = [...standingsBody.querySelectorAll(".participant-toggle")].find(el => el.getAttribute("aria-label") === `Состав: ${item.name}`);
+        next?.focus({preventScroll:true});
+      }
     });
     standingsBody.appendChild(tr);
 
@@ -66,7 +77,7 @@ function renderStandings() {
         card.className = "player-card" + (player.alive ? "" : " out");
         card.innerHTML = `
           <div class="player-name">${escapeHtml(player.name)}</div>
-          <div class="status">${escapeHtml(player.status)}</div>
+          <div class="status">${escapeHtml(player.status)}${player.price != null ? ` · ${formatCost(player.price)}` : ""}</div>
           <div class="player-points">${escapeHtml(player.points)}</div>
         `;
         roster.appendChild(card);
@@ -94,10 +105,17 @@ function renderMatches() {
   }
 }
 
-function applyPayload(data, archived = false) {
+function applyPayload(data, archived = false, preserve = false) {
   payload = data;
-  opened.clear();
-  searchInput.value = "";
+  if (!preserve) { opened.clear(); searchInput.value = ""; paidFilter.checked = false; }
+  const standings = payload.standings || [];
+  const paidCount = standings.filter(item => item.paid === true).length;
+  document.querySelector("#statParticipants").textContent = standings.length;
+  document.querySelector("#statMatches").textContent = payload.matches_count ?? 0;
+  document.querySelector("#statLeader").textContent = standings[0]?.points ?? "—";
+  document.querySelector("#statPaid").textContent = paidCount;
+  document.querySelector("#paidFilterLabel").classList.toggle("hidden", paidCount === 0);
+  if (!paidCount) paidFilter.checked = false;
   document.title = payload.site_title || payload.tournament || "Fantasy Darts";
   document.querySelector("#title").textContent = payload.site_title || payload.tournament || "Fantasy Darts";
   document.querySelector("#updated").textContent = formatUpdated(payload.updated_at, archived);
@@ -126,11 +144,18 @@ function setNavigation(mode) {
 }
 
 async function loadCurrent() {
+  if (loadingCurrent && currentMode === "live") return;
+  const preserve = currentMode === "live" && !!payload && !currentArchiveId;
+  const request = ++navigationVersion;
   currentArchiveId = null;
   setNavigation("live");
-  const data = await fetchJson("data.json");
-  applyPayload(data, false);
-  history.replaceState(null, "", location.pathname);
+  loadingCurrent = true;
+  try {
+    const data = await fetchJson("data.json");
+    if (request !== navigationVersion) return;
+    applyPayload(data, false, preserve && payload.tournament === data.tournament);
+    history.replaceState(null, "", location.pathname);
+  } finally { loadingCurrent = false; }
 }
 
 function formatArchiveDate(value) {
@@ -165,22 +190,26 @@ function renderArchiveList() {
 }
 
 async function showArchiveList() {
+  const request = ++navigationVersion;
   setNavigation("archive-list");
   document.querySelector("#title").textContent = "Архив турниров";
   document.querySelector("#modeLabel").textContent = "FANTASY DARTS";
   document.querySelector("#updated").textContent = "Завершённые турниры";
   document.querySelector("#matchCount").textContent = "";
   archiveItems = await fetchJson("archive/index.json");
+  if (request !== navigationVersion) return;
   if (!Array.isArray(archiveItems)) archiveItems = [];
   renderArchiveList();
   history.replaceState(null, "", location.pathname + "?view=archive");
 }
 
 async function openArchive(item) {
+  const request = ++navigationVersion;
   currentArchiveId = item.id;
   setNavigation("archive-detail");
   const dataPath = item.data || `archive/${encodeURIComponent(item.id)}/data.json`;
   const data = await fetchJson(dataPath);
+  if (request !== navigationVersion) return;
   applyPayload(data, true);
   history.replaceState(null, "", location.pathname + "?archive=" + encodeURIComponent(item.id));
 }
@@ -198,12 +227,14 @@ currentButton.addEventListener("click", () => loadCurrent().catch(showError));
 archiveButton.addEventListener("click", () => showArchiveList().catch(showError));
 document.querySelector("#backToArchiveButton").addEventListener("click", () => showArchiveList().catch(showError));
 searchInput.addEventListener("input", renderStandings);
+paidFilter.addEventListener("change", renderStandings);
 
 document.querySelectorAll(".tab").forEach(button => {
   button.addEventListener("click", () => {
     document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
     button.classList.add("active");
     const view = button.dataset.view;
+    document.querySelector("#standingsFilters").classList.toggle("hidden", view !== "standings");
     document.querySelector("#standingsView").classList.toggle("hidden", view !== "standings");
     document.querySelector("#matchesView").classList.toggle("hidden", view !== "matches");
   });
