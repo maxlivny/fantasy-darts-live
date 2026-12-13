@@ -494,6 +494,87 @@ def parse_pcf_split_brackets(
     return matches
 
 
+def parse_world_championship_split_brackets(
+    wikitext: str,
+    players: dict[str, str],
+    winning_legs_by_round: dict[int, int],
+) -> list[dict[str, Any]]:
+    """PDC World Championship 128: eight 16-player sections plus 8-player finals."""
+    headers = list(re.finditer(r"(?im)^\s*\{\{\s*(16|8)TeamBracket\b", wikitext))
+    if sum(h.group(1) == "16" for h in headers) != 8 or sum(h.group(1) == "8" for h in headers) != 1:
+        raise RuntimeError("PDC World Championship: expected eight 16TeamBracket sections and one 8TeamBracket; refusing to overwrite results.")
+    # A line's empty score must never consume the next line's parameter.
+    field_re = re.compile(r"(?im)^[ \t]*\|[ \t]*RD(\d+)-(team|score)[ \t]*0*(\d+)[ \t]*=[ \t]*([^\r\n]*)$")
+    found = {}
+    first_round_names = set()
+    expected_targets = dict(enumerate((3,3,4,4,5,6,7),1))
+    if winning_legs_by_round != expected_targets:
+        raise RuntimeError("PDC World Championship: expected winning sets 3,3,4,4,5,6,7")
+    for pos, head in enumerate(headers):
+        size = int(head.group(1))
+        end = headers[pos+1].start() if pos+1 < len(headers) else len(wikitext)
+        block = wikitext[head.end():end]
+        # The outer template closes at a standalone }} line; nested PDCFlag
+        # templates are inline. Keep all fields local to their own section.
+        close = re.search(r"(?m)^[ \t]*\}\}[ \t]*$", block)
+        if close:
+            block = block[:close.start()]
+        params = {(int(m[1]), m[2].lower(), int(m[3])): m[4].strip() for m in field_re.finditer(block)}
+        if not params:
+            raise RuntimeError("PDC World Championship: empty bracket section")
+        if size == 16:
+            names = [clean_wikitext_cell(params.get((1, "team", n), "")) for n in range(1,17)]
+            normalized = {normalize_name(n) for n in names if n}
+            if len(normalized) != 16 or first_round_names.intersection(normalized):
+                raise RuntimeError("PDC World Championship: missing or duplicate first-round players")
+            first_round_names.update(normalized)
+        for local in range(1, 4 if size == 8 else 5):
+            rnd = local + (4 if size == 8 else 0)
+            for slot in range(1, size // (2 ** (local-1)) + 1, 2):
+                raw_teams = [params.get((local, 'team', n), '') for n in (slot, slot+1)]
+                raw_scores = [params.get((local, 'score', n), '') for n in (slot, slot+1)]
+                teams = [clean_wikitext_cell(t) for t in raw_teams]
+                if not all(teams):
+                    continue
+                # Exact canonical names, with accent/case normalization; include
+                # real opponents absent from every fantasy roster as well.
+                a, b = [players.get(normalize_name(t), t) for t in teams]
+                if normalize_name(a) == normalize_name(b):
+                    continue
+                scores = [clean_wikitext_cell(t) for t in raw_scores]
+                if all(re.fullmatch(r"\d{1,2}", v) for v in scores):
+                    s1, s2 = map(int, scores)
+                    required = winning_legs_by_round.get(rnd, (3,3,4,4,5,6,7)[rnd-1])
+                    if max(s1,s2) != required or min(s1,s2) >= required:
+                        continue
+                    # Preserve the existing anti-premature-score safeguard.
+                    if any(re.search(r"\bavg\s*=", t, re.I) for t in raw_teams) and not all(re.search(r"\bavg\s*=\s*\d+(?:[.,]\d+)?", t, re.I) for t in raw_teams):
+                        continue
+                    winner, loser = (a,b) if s1>s2 else (b,a)
+                    score = f"{max(s1,s2)}-{min(s1,s2)}"
+                elif sum(bool(WALKOVER_RE.search(v)) for v in scores) == 1:
+                    winner, loser = (a,b) if WALKOVER_RE.search(scores[0]) else (b,a)
+                    score = 'w/o'
+                else:
+                    continue
+                key = (rnd, *sorted((normalize_name(a), normalize_name(b))))
+                item = dict(winner=winner, loser=loser, score=score, round=rnd)
+                if key in found and found[key] != item:
+                    raise RuntimeError(f"PDC World Championship: conflicting duplicate match in round {rnd}: {a} / {b}")
+                found[key] = item
+    if len(first_round_names) != 128:
+        raise RuntimeError("PDC World Championship: expected 128 first-round players")
+    matches = sorted(found.values(), key=lambda m: m['round'])
+    occupied = set()
+    for m in matches:
+        for name in (m['winner'], m['loser']):
+            key = (m['round'], normalize_name(name))
+            if key in occupied:
+                raise RuntimeError(f"PDC World Championship: player appears twice in round {m['round']}: {name}")
+            occupied.add(key)
+    return matches
+
+
 def parse_wdf_open_bracket(
     wikitext: str,
     players: dict[str, str],
@@ -628,6 +709,11 @@ def fetch_wikipedia_matches(
     if "wdf world darts championship" in title.casefold():
         matches = parse_wdf_open_bracket(wikitext, players, winning_legs_by_round)
         print(f"Wikipedia WDF Open bracket: {len(matches)} completed matches.")
+        return matches
+
+    if "pdc world darts championship" in title.casefold() and first_round_matches == 64:
+        matches = parse_world_championship_split_brackets(wikitext, players, winning_legs_by_round)
+        print(f"Wikipedia PDC World Championship split brackets: {len(matches)} completed matches.")
         return matches
 
     # PCF uses five separate templates whose local RD/slot numbers repeat.
@@ -1422,6 +1508,7 @@ def calculate_grand_slam(project: dict[str, Any], parsed: dict[str, Any]) -> dic
                           "alive": sum(row["alive"] for row in rows),
                           "cost": round(sum(float(x) for x in prices), 2),
                           "rating": normalize_name(participant.get("name", "")) in rating_names,
+                          "paid": bool(participant.get("paid", False)),
                           "players": rows})
     standings.sort(key=lambda x: (-x["points"], x["cost"], normalize_name(x["name"])))
     for i, entry in enumerate(standings, 1):
@@ -1644,6 +1731,7 @@ def calculate(project: dict[str, Any], matches: list[dict[str, Any]]) -> dict[st
                 "alive": alive,
                 "cost": cost,
                 "rating": normalize_name(name) in rating_names,
+                "paid": bool(participant.get("paid", False)),
                 "players": roster_rows,
             }
         )
