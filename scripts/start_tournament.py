@@ -71,6 +71,10 @@ def parse_fantasy_csv(path: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]
                     pass
             i += 1
             continue
+        if first == "Участники платной лиги" and len(row) > 1:
+            meta["paid_participants"] = [x.strip() for x in re.split(r"[\n|]+", row[1]) if x.strip()]
+            i += 1
+            continue
         if first == "Время выгрузки" and len(row) > 1:
             meta["exported_at"] = row[1].strip()
             i += 1
@@ -109,8 +113,8 @@ def parse_fantasy_csv(path: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]
         raise ValueError("CSV: не удалось найти пары строк «состав + цены».")
 
     roster_sizes = {len(p["players"]) for p in participants}
-    if not roster_sizes.issubset({7, 8, 10, 11, 12, 15, 16}):
-        raise ValueError(f"CSV: допустимы составы из 7, 8, 10, 11, 12, 15 или 16 игроков: {sorted(roster_sizes)}")
+    if not roster_sizes.issubset({7, 8, 10, 11, 12, 15, 16, 17}):
+        raise ValueError(f"CSV: допустимы составы из 7, 8, 10, 11, 12, 15, 16 или 17 игроков: {sorted(roster_sizes)}")
     meta["roster_size"] = max(roster_sizes)
     return participants, meta
 
@@ -235,6 +239,13 @@ def main() -> None:
     if len({norm(x) for x in rating_participants}) != len(rating_participants):
         raise ValueError("В рейтинговом списке есть повторяющиеся имена")
     registered = {norm(p["name"]) for p in participants}
+    paid_names = {norm(x) for x in meta.get("paid_participants", [])}
+    missing_paid = paid_names - registered
+    if missing_paid:
+        raise ValueError("Участники платной лиги не найдены в CSV: " + ", ".join(sorted(missing_paid)))
+    for participant in participants:
+        participant["paid"] = norm(participant["name"]) in paid_names
+    print(f"Paid league participants: {sum(p['paid'] for p in participants)}")
     missing = [x for x in rating_participants if norm(x) not in registered]
     if missing:
         raise ValueError("Не собрали состав (замените резервистами): " + ", ".join(missing))
@@ -292,6 +303,7 @@ def main() -> None:
             "alive": len(roster),
             "cost": round(sum(float(x) for x in prices), 2),
             "rating": norm(participant["name"]) in rating_set,
+            "paid": bool(participant.get("paid", False)),
             "players": [
                 {"name": player, "points": 0, "status": "В ИГРЕ", "alive": True,
                  "price": float(prices[i]) if i < len(prices) else 0}
