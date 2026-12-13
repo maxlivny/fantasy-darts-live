@@ -47,7 +47,7 @@ function renderStandings() {
     tr.className = "main-row" + (item.rating ? " rating" : "");
     tr.innerHTML = `
       <td>${escapeHtml(item.place)}</td>
-      <td><span class="name">${escapeHtml(item.name)}</span></td>
+      <td><span class="name">${escapeHtml(item.name)}</span>${item.paid === true ? '<span title="Участник платной лиги" aria-label="Участник платной лиги" style="margin-left:7px;color:#facc15;font-weight:800;white-space:nowrap">$</span>' : ''}</td>
       <td class="points">${escapeHtml(item.points)}</td>
       <td class="alive">${escapeHtml(item.alive)}</td>
       <td class="cost">${formatCost(item.cost)}</td>
