@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Fantasy Darts Live</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261213-design1">
 </head>
 <body>
   <header class="topbar">
     <div>
-      <div class="eyebrow" id="modeLabel">LIVE RESULTS</div>
+      <div class="brand"><span class="brand-mark" aria-hidden="true">◎</span> FANTASY DARTS <span id="modeLabel" class="mode-label">LIVE RESULTS</span></div>
       <h1 id="title">Fantasy Darts</h1>
       <div class="meta">
         <span id="updated">Загрузка…</span>
@@ -19,33 +19,44 @@
     <div class="header-actions">
       <button id="currentButton" class="nav-button active">Текущий турнир</button>
       <button id="archiveButton" class="nav-button">Архив</button>
-      <button id="refreshButton">Обновить</button>
+      <button id="refreshButton"><span aria-hidden="true">↻</span> Обновить</button>
     </div>
   </header>
 
   <main>
     <section id="tournamentSection">
-      <section class="controls">
-        <input id="search" type="search" placeholder="Найти участника">
-        <button class="tab active" data-view="standings">Таблица</button>
-        <button class="tab" data-view="matches">Последние матчи</button>
+      <section class="overview" aria-label="Сводка турнира">
+        <div class="stat"><span>Участники</span><strong id="statParticipants">—</strong></div>
+        <div class="stat"><span>Завершено матчей</span><strong id="statMatches">—</strong></div>
+        <div class="stat"><span>Очки лидера</span><strong id="statLeader">—</strong></div>
+        <div class="stat"><span>Платная лига</span><strong id="statPaid">—</strong></div>
       </section>
-
+      <section class="controls">
+        <div class="tabs" aria-label="Раздел турнира">
+          <button class="tab active" data-view="standings">Таблица</button>
+          <button class="tab" data-view="matches">Последние матчи</button>
+        </div>
+        <div class="filters" id="standingsFilters">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Найти участника" aria-label="Найти участника"></label>
+          <label class="paid-filter" id="paidFilterLabel"><input id="paidFilter" type="checkbox"><span class="paid-symbol">$</span> Платная лига</label>
+        </div>
+      </section>
       <div id="archiveNotice" class="archive-notice hidden">
         <span>Вы просматриваете завершённый турнир.</span>
         <button id="backToArchiveButton">Вернуться к архиву</button>
       </div>
 
       <section id="standingsView">
+        <div class="table-info"><span id="shownCount" aria-live="polite"></span><span class="legend"><span class="rating-dot"></span> Рейтинг <span class="paid-symbol">$</span> Платная лига</span></div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Место</th>
-                <th>Участник</th>
-                <th>Итого</th>
-                <th>В игре</th>
-                <th>Стоимость</th>
+                <th scope="col">№</th>
+                <th scope="col">Участник</th>
+                <th scope="col">Очки</th>
+                <th scope="col">В игре</th>
+                <th scope="col">Бюджет</th>
               </tr>
             </thead>
             <tbody id="standings"></tbody>
@@ -79,6 +90,6 @@
     </tr>
   </template>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=20261213-design1"></script>
 </body>
 </html>
