@@ -499,10 +499,37 @@ def parse_world_championship_split_brackets(
     players: dict[str, str],
     winning_legs_by_round: dict[int, int],
 ) -> list[dict[str, Any]]:
-    """PDC World Championship 128: eight 16-player sections plus 8-player finals."""
-    headers = list(re.finditer(r"(?im)^\s*\{\{\s*(16|8)TeamBracket\b", wikitext))
-    if sum(h.group(1) == "16" for h in headers) != 8 or sum(h.group(1) == "8" for h in headers) != 1:
-        raise RuntimeError("PDC World Championship: expected eight 16TeamBracket sections and one 8TeamBracket; refusing to overwrite results.")
+    """PDC World Championship: isolate brackets by Draw headings, not template names."""
+    # Wikipedia can change bracket template names/variants; headings and RD
+    # fields are stable. Never scan Schedule or other unrelated sections.
+    draw = re.search(r"(?im)^[ \t]*==[ \t]*Draw[ \t]*==[ \t]*$", wikitext)
+    if not draw:
+        raise RuntimeError("PDC World Championship: Draw heading not found")
+    body = wikitext[draw.end():]
+    end = re.search(r"(?m)^[ \t]*==(?!=)[^\r\n]+?(?<![=])==[ \t]*$", body)
+    if end:
+        body = body[:end.start()]
+    heading_re = re.compile(r"(?im)^[ \t]*(={3,6})[ \t]*(Finals|Section[ \t]+[1-8])[ \t]*\1[ \t]*$")
+    headers = list(heading_re.finditer(body))
+    labels = [re.sub(r"\s+", " ", h.group(2).strip()).casefold() for h in headers]
+    expected = {"finals", *(f"section {n}" for n in range(1,9))}
+    if len(labels) != 9 or set(labels) != expected:
+        raise RuntimeError(f"PDC World Championship: expected Finals and Sections 1–8; found {labels}")
+    print(f"PDC World Championship: found draw headings {labels}")
+
+    def wdc_team(raw: str) -> str:
+        # PDCFlag may use a positional name or named txt= (e.g. Dawid Herberg).
+        # Empty future-round flags (avg= only) are not players.
+        def flag(m: re.Match[str]) -> str:
+            parts = [p.strip() for p in m.group(1).split("|")]
+            for p in parts:
+                if re.match(r"(?i)^txt\s*=", p):
+                    return p.split("=", 1)[1].strip()
+            return parts[0] if parts and "=" not in parts[0] else ""
+        raw = re.sub(r"\{\{\s*PDCFlag\s*\|([^{}]*)\}\}", flag, raw, flags=re.I)
+        cleaned = clean_wikitext_cell(raw).replace("&nbsp;", " ").strip()
+        return cleaned
+
     # A line's empty score must never consume the next line's parameter.
     field_re = re.compile(r"(?im)^[ \t]*\|[ \t]*RD(\d+)-(team|score)[ \t]*0*(\d+)[ \t]*=[ \t]*([^\r\n]*)$")
     found = {}
@@ -511,19 +538,21 @@ def parse_world_championship_split_brackets(
     if winning_legs_by_round != expected_targets:
         raise RuntimeError("PDC World Championship: expected winning sets 3,3,4,4,5,6,7")
     for pos, head in enumerate(headers):
-        size = int(head.group(1))
-        end = headers[pos+1].start() if pos+1 < len(headers) else len(wikitext)
-        block = wikitext[head.end():end]
-        # The outer template closes at a standalone }} line; nested PDCFlag
-        # templates are inline. Keep all fields local to their own section.
-        close = re.search(r"(?m)^[ \t]*\}\}[ \t]*$", block)
-        if close:
-            block = block[:close.start()]
-        params = {(int(m[1]), m[2].lower(), int(m[3])): m[4].strip() for m in field_re.finditer(block)}
-        if not params:
-            raise RuntimeError("PDC World Championship: empty bracket section")
+        size = 8 if labels[pos] == "finals" else 16
+        end = headers[pos+1].start() if pos+1 < len(headers) else len(body)
+        block = body[head.end():end]
+        # Fields are local to a heading. Reject duplicates rather than silently
+        # combining different brackets that reset their slot numbering.
+        params = {}
+        for m in field_re.finditer(block):
+            key = (int(m[1]), m[2].lower(), int(m[3]))
+            if key in params:
+                raise RuntimeError(f"PDC World Championship: duplicate field {key} in {labels[pos]}")
+            params[key] = m[4].strip()
+        if not params or not all((1, "team", n) in params for n in range(1, size+1)):
+            raise RuntimeError(f"PDC World Championship: incomplete bracket fields in {labels[pos]}")
         if size == 16:
-            names = [clean_wikitext_cell(params.get((1, "team", n), "")) for n in range(1,17)]
+            names = [wdc_team(params.get((1, "team", n), "")) for n in range(1,17)]
             normalized = {normalize_name(n) for n in names if n}
             if len(normalized) != 16 or first_round_names.intersection(normalized):
                 raise RuntimeError("PDC World Championship: missing or duplicate first-round players")
@@ -533,7 +562,7 @@ def parse_world_championship_split_brackets(
             for slot in range(1, size // (2 ** (local-1)) + 1, 2):
                 raw_teams = [params.get((local, 'team', n), '') for n in (slot, slot+1)]
                 raw_scores = [params.get((local, 'score', n), '') for n in (slot, slot+1)]
-                teams = [clean_wikitext_cell(t) for t in raw_teams]
+                teams = [wdc_team(t) for t in raw_teams]
                 if not all(teams):
                     continue
                 # Exact canonical names, with accent/case normalization; include
