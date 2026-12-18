@@ -1,6 +1,6 @@
 {
   "tournament": "Fantasy PDC World Darts Championship 2027",
-  "updated_at": "2026-12-18T21:25:35.004082+00:00",
+  "updated_at": "2026-12-18T21:30:54.852621+00:00",
   "standings": [
     {
       "name": "Ярослав Кирюшкин",
@@ -1955,7 +1955,7 @@
     {
       "name": "Артём Кондратов",
       "points": 11,
-      "alive": 12,
+      "alive": 11,
       "cost": 274.7,
       "rating": true,
       "paid": false,
@@ -2061,8 +2061,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -3255,7 +3255,7 @@
     {
       "name": "Егор Королев",
       "points": 10,
-      "alive": 12,
+      "alive": 11,
       "cost": 274.7,
       "rating": true,
       "paid": false,
@@ -3347,8 +3347,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -3775,7 +3775,7 @@
     {
       "name": "Олег Ермаков",
       "points": 10,
-      "alive": 14,
+      "alive": 13,
       "cost": 274.9,
       "rating": true,
       "paid": false,
@@ -3860,8 +3860,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -6115,7 +6115,7 @@
     {
       "name": "Павел Шагаев",
       "points": 9,
-      "alive": 11,
+      "alive": 10,
       "cost": 274.9,
       "rating": true,
       "paid": false,
@@ -6200,8 +6200,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -7025,7 +7025,7 @@
     {
       "name": "Сергей Шорин",
       "points": 9,
-      "alive": 10,
+      "alive": 9,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -7089,8 +7089,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -7155,7 +7155,7 @@
     {
       "name": "Наташа Кириллова",
       "points": 8,
-      "alive": 9,
+      "alive": 8,
       "cost": 273.0,
       "rating": true,
       "paid": true,
@@ -7247,8 +7247,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -8455,7 +8455,7 @@
     {
       "name": "Максим Алдошин",
       "points": 7,
-      "alive": 14,
+      "alive": 13,
       "cost": 273.7,
       "rating": true,
       "paid": true,
@@ -8540,8 +8540,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -9885,7 +9885,7 @@
     {
       "name": "Фаниль Фатыхов",
       "points": 6,
-      "alive": 11,
+      "alive": 10,
       "cost": 273.4,
       "rating": true,
       "paid": false,
@@ -9977,8 +9977,8 @@
         {
           "name": "Mickey Mansell",
           "points": 0,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 7.9
         },
         {
@@ -11475,6 +11475,12 @@
       "round": 1
     },
     {
+      "winner": "Cam Crabtree",
+      "loser": "Mickey Mansell",
+      "score": "3-0",
+      "round": 1
+    },
+    {
       "winner": "Ryan Searle",
       "loser": "Tom Sykes",
       "score": "3-2",
@@ -11509,15 +11515,9 @@
       "loser": "Gemma Hayter",
       "score": "3-1",
       "round": 1
-    },
-    {
-      "winner": "Dirk van Duijvenbode",
-      "loser": "Rudie van Staden",
-      "score": "3-1",
-      "round": 1
     }
   ],
-  "matches_count": 53,
+  "matches_count": 54,
   "site_title": "Fantasy PDC World Darts Championship 2027",
   "refresh_seconds": 60,
   "source_url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
