@@ -1,11 +1,11 @@
 {
   "tournament": "Fantasy PDC World Darts Championship 2027",
-  "updated_at": "2026-12-30T16:31:06.470847+00:00",
+  "updated_at": "2026-12-30T16:35:38.418659+00:00",
   "standings": [
     {
       "name": "Ярослав Кирюшкин",
       "points": 66,
-      "alive": 6,
+      "alive": 5,
       "cost": 272.4,
       "rating": true,
       "paid": false,
@@ -97,8 +97,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -133,138 +133,8 @@
       "place": 1
     },
     {
-      "name": "Павел Шагаев",
-      "points": 57,
-      "alive": 5,
-      "cost": 274.9,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Littler",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 50.0
-        },
-        {
-          "name": "Luke Humphries",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 44.5
-        },
-        {
-          "name": "Ross Smith",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 25.9
-        },
-        {
-          "name": "Martin Schindler",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 21.3
-        },
-        {
-          "name": "Josh Rock",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.2
-        },
-        {
-          "name": "Chris Dobey",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.6
-        },
-        {
-          "name": "Rob Cross",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 16.0
-        },
-        {
-          "name": "Damon Heta",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.4
-        },
-        {
-          "name": "Daryl Gurney",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 12.0
-        },
-        {
-          "name": "Ricardo Pietreczko",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 9.0
-        },
-        {
-          "name": "Raymond van Barneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.1
-        },
-        {
-          "name": "Mickey Mansell",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.9
-        },
-        {
-          "name": "Darius Labanauskas",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.7
-        },
-        {
-          "name": "Brendan Dolan",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.9
-        },
-        {
-          "name": "Beau Greaves",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.0
-        },
-        {
-          "name": "Madars Razma",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.9
-        },
-        {
-          "name": "Fallon Sherrock",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.5
-        }
-      ],
-      "place": 2
-    },
-    {
       "name": "Костя Виноградов",
-      "points": 56,
+      "points": 61,
       "alive": 3,
       "cost": 274.9,
       "rating": true,
@@ -300,7 +170,7 @@
         },
         {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
@@ -390,11 +260,11 @@
           "price": 5.7
         }
       ],
-      "place": 3
+      "place": 2
     },
     {
       "name": "Егор Ее",
-      "points": 55,
+      "points": 60,
       "alive": 5,
       "cost": 274.1,
       "rating": true,
@@ -416,7 +286,7 @@
         },
         {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
@@ -518,6 +388,136 @@
           "status": "ВЫБЫЛ",
           "alive": false,
           "price": 2.9
+        }
+      ],
+      "place": 3
+    },
+    {
+      "name": "Павел Шагаев",
+      "points": 57,
+      "alive": 4,
+      "cost": 274.9,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Littler",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 50.0
+        },
+        {
+          "name": "Luke Humphries",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 44.5
+        },
+        {
+          "name": "Ross Smith",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 25.9
+        },
+        {
+          "name": "Martin Schindler",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 21.3
+        },
+        {
+          "name": "Josh Rock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.2
+        },
+        {
+          "name": "Chris Dobey",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.6
+        },
+        {
+          "name": "Rob Cross",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 16.0
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Daryl Gurney",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.0
+        },
+        {
+          "name": "Ricardo Pietreczko",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 9.0
+        },
+        {
+          "name": "Raymond van Barneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 8.1
+        },
+        {
+          "name": "Mickey Mansell",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.9
+        },
+        {
+          "name": "Darius Labanauskas",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.7
+        },
+        {
+          "name": "Brendan Dolan",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.9
+        },
+        {
+          "name": "Beau Greaves",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.0
+        },
+        {
+          "name": "Madars Razma",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.9
+        },
+        {
+          "name": "Fallon Sherrock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.5
         }
       ],
       "place": 4
@@ -783,9 +783,139 @@
       "place": 6
     },
     {
-      "name": "Владислав Коржавин",
+      "name": "Евгений Шестаков",
       "points": 53,
       "alive": 5,
+      "cost": 268.3,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "James Wade",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 22.5
+        },
+        {
+          "name": "Stephen Bunting",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.8
+        },
+        {
+          "name": "Jermaine Wattimena",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.0
+        },
+        {
+          "name": "Ryan Searle",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.7
+        },
+        {
+          "name": "Chris Dobey",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.6
+        },
+        {
+          "name": "Dirk van Duijvenbode",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.5
+        },
+        {
+          "name": "Rob Cross",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 16.0
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Ryan Joyce",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 13.4
+        },
+        {
+          "name": "William O'Connor",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.8
+        },
+        {
+          "name": "Daryl Gurney",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.0
+        },
+        {
+          "name": "Karel Sedlacek",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 11.3
+        },
+        {
+          "name": "Joe Cullen",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 9.5
+        },
+        {
+          "name": "Paolo Nebrida",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.4
+        },
+        {
+          "name": "Brendan Dolan",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.9
+        }
+      ],
+      "place": 7
+    },
+    {
+      "name": "Владислав Коржавин",
+      "points": 53,
+      "alive": 4,
       "cost": 272.5,
       "rating": true,
       "paid": false,
@@ -884,8 +1014,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -910,7 +1040,7 @@
           "price": 2.9
         }
       ],
-      "place": 7
+      "place": 8
     },
     {
       "name": "Виктор Фомин",
@@ -1040,12 +1170,12 @@
           "price": 3.0
         }
       ],
-      "place": 8
+      "place": 9
     },
     {
       "name": "Виталий Дубровский",
       "points": 52,
-      "alive": 5,
+      "alive": 4,
       "cost": 274.5,
       "rating": true,
       "paid": false,
@@ -1095,8 +1225,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -1170,12 +1300,12 @@
           "price": 2.3
         }
       ],
-      "place": 9
+      "place": 10
     },
     {
       "name": "Роман Изутов",
       "points": 52,
-      "alive": 3,
+      "alive": 2,
       "cost": 274.5,
       "rating": true,
       "paid": false,
@@ -1232,8 +1362,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -1300,7 +1430,7 @@
           "price": 3.1
         }
       ],
-      "place": 10
+      "place": 11
     },
     {
       "name": "Кирилл Кузьмин",
@@ -1430,7 +1560,7 @@
           "price": 2.6
         }
       ],
-      "place": 11
+      "place": 12
     },
     {
       "name": "Alicus Lomov",
@@ -1560,7 +1690,267 @@
           "price": 2.9
         }
       ],
-      "place": 12
+      "place": 13
+    },
+    {
+      "name": "Тимур Исмаилов",
+      "points": 50,
+      "alive": 3,
+      "cost": 273.9,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Gian van Veen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 38.8
+        },
+        {
+          "name": "Michael van Gerwen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 36.7
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Ross Smith",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 25.9
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Dirk van Duijvenbode",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.5
+        },
+        {
+          "name": "Rob Cross",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 16.0
+        },
+        {
+          "name": "Niko Springer",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.0
+        },
+        {
+          "name": "William O'Connor",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.8
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Sebastian Bialecki",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.8
+        },
+        {
+          "name": "Scott Williams",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 8.5
+        },
+        {
+          "name": "Ricky Evans",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.6
+        },
+        {
+          "name": "Connor Scutt",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.3
+        },
+        {
+          "name": "James Hurrell",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.4
+        },
+        {
+          "name": "Beau Greaves",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.0
+        },
+        {
+          "name": "Anton Ostlund",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.9
+        }
+      ],
+      "place": 14
+    },
+    {
+      "name": "Олег Шляпин",
+      "points": 50,
+      "alive": 4,
+      "cost": 274.8,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Humphries",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 44.5
+        },
+        {
+          "name": "Michael van Gerwen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 36.7
+        },
+        {
+          "name": "Kevin Doets",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 24.0
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Dirk van Duijvenbode",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.5
+        },
+        {
+          "name": "Rob Cross",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 16.0
+        },
+        {
+          "name": "Tommy Morris",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 13.6
+        },
+        {
+          "name": "Kim Huybrechts",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 13.3
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Henry Coates",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.4
+        },
+        {
+          "name": "Jeffrey de Graaf",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.1
+        },
+        {
+          "name": "Dave Chisnall",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 9.4
+        },
+        {
+          "name": "Ricky Evans",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.6
+        },
+        {
+          "name": "Brendan Dolan",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.9
+        },
+        {
+          "name": "James Hurrell",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.4
+        },
+        {
+          "name": "Ritchie Edhouse",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.7
+        }
+      ],
+      "place": 15
     },
     {
       "name": "Григорий Адамов",
@@ -1690,137 +2080,7 @@
           "price": 2.6
         }
       ],
-      "place": 13
-    },
-    {
-      "name": "Евгений Шестаков",
-      "points": 48,
-      "alive": 6,
-      "cost": 268.3,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Stephen Bunting",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.8
-        },
-        {
-          "name": "Jermaine Wattimena",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.0
-        },
-        {
-          "name": "Ryan Searle",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.7
-        },
-        {
-          "name": "Chris Dobey",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.6
-        },
-        {
-          "name": "Dirk van Duijvenbode",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.5
-        },
-        {
-          "name": "Rob Cross",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 16.0
-        },
-        {
-          "name": "Damon Heta",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.4
-        },
-        {
-          "name": "Ryan Joyce",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 13.4
-        },
-        {
-          "name": "William O'Connor",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.8
-        },
-        {
-          "name": "Daryl Gurney",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 12.0
-        },
-        {
-          "name": "Karel Sedlacek",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.3
-        },
-        {
-          "name": "Joe Cullen",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 9.5
-        },
-        {
-          "name": "Paolo Nebrida",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.4
-        },
-        {
-          "name": "Brendan Dolan",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.9
-        }
-      ],
-      "place": 14
+      "place": 16
     },
     {
       "name": "Андрей Цымбалов",
@@ -1950,7 +2210,7 @@
           "price": 3.6
         }
       ],
-      "place": 15
+      "place": 17
     },
     {
       "name": "Александр Агапов",
@@ -2080,7 +2340,7 @@
           "price": 2.1
         }
       ],
-      "place": 16
+      "place": 18
     },
     {
       "name": "Игорь Мошков",
@@ -2210,7 +2470,7 @@
           "price": 3.8
         }
       ],
-      "place": 17
+      "place": 19
     },
     {
       "name": "Сергей Владимиров",
@@ -2340,7 +2600,7 @@
           "price": 2.0
         }
       ],
-      "place": 18
+      "place": 20
     },
     {
       "name": "Виталя Медведевских",
@@ -2470,7 +2730,267 @@
           "price": 5.3
         }
       ],
-      "place": 19
+      "place": 21
+    },
+    {
+      "name": "Михаил Дружинин",
+      "points": 47,
+      "alive": 5,
+      "cost": 274.0,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Gian van Veen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 38.8
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Ross Smith",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 25.9
+        },
+        {
+          "name": "Kevin Doets",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 24.0
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Stephen Bunting",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.8
+        },
+        {
+          "name": "Rob Cross",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 16.0
+        },
+        {
+          "name": "Ryan Joyce",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 13.4
+        },
+        {
+          "name": "Lihao Wen",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.3
+        },
+        {
+          "name": "Dawid Herberg",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.2
+        },
+        {
+          "name": "Fred Krueger",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.2
+        },
+        {
+          "name": "Jesus Salate",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.2
+        },
+        {
+          "name": "Christian Kist",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.1
+        },
+        {
+          "name": "Owen Bates",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.1
+        },
+        {
+          "name": "Jose Marques",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.0
+        }
+      ],
+      "place": 22
+    },
+    {
+      "name": "Александр Сидоркин",
+      "points": 47,
+      "alive": 4,
+      "cost": 274.7,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Littler",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 50.0
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Kevin Doets",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 24.0
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Jermaine Wattimena",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.0
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Dirk van Duijvenbode",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.5
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Niko Springer",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.0
+        },
+        {
+          "name": "Kim Huybrechts",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 13.3
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Sebastian Bialecki",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.8
+        },
+        {
+          "name": "Rob Owen",
+          "points": 1,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 8.0
+        },
+        {
+          "name": "Brody Klinge",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.5
+        },
+        {
+          "name": "Beau Greaves",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.0
+        },
+        {
+          "name": "Fallon Sherrock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.5
+        },
+        {
+          "name": "Mario Vandenbogaerde",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.6
+        }
+      ],
+      "place": 23
     },
     {
       "name": "Михаил Смирнов",
@@ -2600,143 +3120,13 @@
           "price": 2.1
         }
       ],
-      "place": 20
+      "place": 24
     },
     {
-      "name": "Тимур Исмаилов",
-      "points": 45,
-      "alive": 3,
-      "cost": 273.9,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Gian van Veen",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 38.8
-        },
-        {
-          "name": "Michael van Gerwen",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 36.7
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Ross Smith",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 25.9
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "Dirk van Duijvenbode",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.5
-        },
-        {
-          "name": "Rob Cross",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 16.0
-        },
-        {
-          "name": "Niko Springer",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.0
-        },
-        {
-          "name": "William O'Connor",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.8
-        },
-        {
-          "name": "Tom Sykes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.2
-        },
-        {
-          "name": "Sebastian Bialecki",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.8
-        },
-        {
-          "name": "Scott Williams",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.5
-        },
-        {
-          "name": "Ricky Evans",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.6
-        },
-        {
-          "name": "Connor Scutt",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.3
-        },
-        {
-          "name": "James Hurrell",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.4
-        },
-        {
-          "name": "Beau Greaves",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.0
-        },
-        {
-          "name": "Anton Ostlund",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.9
-        }
-      ],
-      "place": 21
-    },
-    {
-      "name": "Олег Шляпин",
-      "points": 45,
+      "name": "Фаниль Фатыхов",
+      "points": 46,
       "alive": 4,
-      "cost": 274.8,
+      "cost": 273.4,
       "rating": true,
       "paid": false,
       "players": [
@@ -2748,11 +3138,11 @@
           "price": 44.5
         },
         {
-          "name": "Michael van Gerwen",
-          "points": 3,
+          "name": "Gerwyn Price",
+          "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 36.7
+          "price": 41.1
         },
         {
           "name": "Kevin Doets",
@@ -2763,24 +3153,24 @@
         },
         {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
         },
         {
-          "name": "Niels Zonneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.1
-        },
-        {
-          "name": "Dirk van Duijvenbode",
+          "name": "Luke Woodhouse",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 16.5
+          "price": 20.7
+        },
+        {
+          "name": "Josh Rock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.2
         },
         {
           "name": "Rob Cross",
@@ -2790,6 +3180,13 @@
           "price": 16.0
         },
         {
+          "name": "Krzysztof Ratajski",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.1
+        },
+        {
           "name": "Tommy Morris",
           "points": 0,
           "status": "ВЫБЫЛ",
@@ -2797,32 +3194,18 @@
           "price": 13.6
         },
         {
-          "name": "Kim Huybrechts",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 13.3
-        },
-        {
-          "name": "Tom Sykes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.2
-        },
-        {
-          "name": "Henry Coates",
+          "name": "Charlie Manby",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 10.4
+          "price": 11.7
         },
         {
-          "name": "Jeffrey de Graaf",
-          "points": 1,
+          "name": "Cristo Reyes",
+          "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 10.1
+          "price": 10.0
         },
         {
           "name": "Dave Chisnall",
@@ -2832,25 +3215,11 @@
           "price": 9.4
         },
         {
-          "name": "Ricky Evans",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.6
-        },
-        {
-          "name": "Brendan Dolan",
+          "name": "Mickey Mansell",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 6.9
-        },
-        {
-          "name": "James Hurrell",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.4
+          "price": 7.9
         },
         {
           "name": "Ritchie Edhouse",
@@ -2858,9 +3227,160 @@
           "status": "ВЫБЫЛ",
           "alive": false,
           "price": 5.7
+        },
+        {
+          "name": "Jeffrey de Zwaan",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.4
+        },
+        {
+          "name": "Nitin Kumar",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.4
+        },
+        {
+          "name": "Lok Yin Lee",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.3
         }
       ],
-      "place": 22
+      "place": 25
+    },
+    {
+      "name": "Диана Михайлова",
+      "points": 45,
+      "alive": 4,
+      "cost": 273.9,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Humphries",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 44.5
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "James Wade",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 22.5
+        },
+        {
+          "name": "Stephen Bunting",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.8
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Krzysztof Ratajski",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.1
+        },
+        {
+          "name": "Niko Springer",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.0
+        },
+        {
+          "name": "Ryan Joyce",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 13.4
+        },
+        {
+          "name": "Henry Coates",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.4
+        },
+        {
+          "name": "Joe Cullen",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 9.5
+        },
+        {
+          "name": "Connor Scutt",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.3
+        },
+        {
+          "name": "Darryl Pilgrim",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.5
+        },
+        {
+          "name": "Man Lok Leung",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.1
+        },
+        {
+          "name": "Greg Ritchie",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 4.6
+        },
+        {
+          "name": "Kam Weng Cheng",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.2
+        }
+      ],
+      "place": 26
     },
     {
       "name": "Илья Гридчин",
@@ -2990,7 +3510,137 @@
           "price": 6.0
         }
       ],
-      "place": 23
+      "place": 27
+    },
+    {
+      "name": "Никита Осинний",
+      "points": 45,
+      "alive": 3,
+      "cost": 275.0,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Littler",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 50.0
+        },
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Martin Schindler",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 21.3
+        },
+        {
+          "name": "Jermaine Wattimena",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.0
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Henry Coates",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.4
+        },
+        {
+          "name": "Lukas Wenig",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.1
+        },
+        {
+          "name": "Bradley Brooks",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.0
+        },
+        {
+          "name": "Richard Veenstra",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.7
+        },
+        {
+          "name": "Daniel Klose",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 4.5
+        },
+        {
+          "name": "Jack Drayton",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.6
+        },
+        {
+          "name": "Fallon Sherrock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.5
+        },
+        {
+          "name": "Lisa Ashton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.3
+        }
+      ],
+      "place": 28
     },
     {
       "name": "Константин Юрьев",
@@ -3120,7 +3770,7 @@
           "price": 2.7
         }
       ],
-      "place": 24
+      "place": 29
     },
     {
       "name": "Юрий Вязовский",
@@ -3250,12 +3900,272 @@
           "price": 2.0
         }
       ],
-      "place": 25
+      "place": 30
+    },
+    {
+      "name": "Рустем Валеев",
+      "points": 44,
+      "alive": 1,
+      "cost": 274.6,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Michael van Gerwen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 36.7
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Martin Schindler",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 21.3
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Gabriel Clemens",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.1
+        },
+        {
+          "name": "Charlie Manby",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 11.7
+        },
+        {
+          "name": "Justin Hood",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.9
+        },
+        {
+          "name": "Michael Smith",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 9.6
+        },
+        {
+          "name": "Scott Williams",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 8.5
+        },
+        {
+          "name": "Raymond van Barneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 8.1
+        },
+        {
+          "name": "Ricky Evans",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.6
+        },
+        {
+          "name": "Beau Greaves",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.0
+        },
+        {
+          "name": "Fallon Sherrock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.5
+        }
+      ],
+      "place": 31
+    },
+    {
+      "name": "Кристина Полянская",
+      "points": 43,
+      "alive": 3,
+      "cost": 271.4,
+      "rating": true,
+      "paid": true,
+      "players": [
+        {
+          "name": "Luke Humphries",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 44.5
+        },
+        {
+          "name": "Kevin Doets",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 24.0
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "James Wade",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 22.5
+        },
+        {
+          "name": "Martin Schindler",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 21.3
+        },
+        {
+          "name": "Jermaine Wattimena",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 20.0
+        },
+        {
+          "name": "Danny Noppert",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.9
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Dirk van Duijvenbode",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.5
+        },
+        {
+          "name": "Charlie Manby",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 11.7
+        },
+        {
+          "name": "Jeffrey de Graaf",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.1
+        },
+        {
+          "name": "Cristo Reyes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.0
+        },
+        {
+          "name": "Ricardo Pietreczko",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 9.0
+        },
+        {
+          "name": "Ricky Evans",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.6
+        },
+        {
+          "name": "Keane Barry",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.8
+        },
+        {
+          "name": "Motomu Sakai",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.6
+        },
+        {
+          "name": "Nitin Kumar",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.4
+        }
+      ],
+      "place": 32
     },
     {
       "name": "Макс Мацюсь",
       "points": 43,
-      "alive": 4,
+      "alive": 3,
       "cost": 272.2,
       "rating": true,
       "paid": true,
@@ -3326,8 +4236,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -3380,7 +4290,7 @@
           "price": 5.7
         }
       ],
-      "place": 26
+      "place": 33
     },
     {
       "name": "Дмитрий Никитин",
@@ -3510,7 +4420,7 @@
           "price": 2.9
         }
       ],
-      "place": 27
+      "place": 34
     },
     {
       "name": "Дмитрий Корышев",
@@ -3640,7 +4550,7 @@
           "price": 4.0
         }
       ],
-      "place": 28
+      "place": 35
     },
     {
       "name": "Дима Курушин",
@@ -3770,7 +4680,7 @@
           "price": 7.6
         }
       ],
-      "place": 29
+      "place": 36
     },
     {
       "name": "Олег Ермаков",
@@ -3900,12 +4810,12 @@
           "price": 2.8
         }
       ],
-      "place": 30
+      "place": 37
     },
     {
       "name": "Павел Соколов",
       "points": 43,
-      "alive": 4,
+      "alive": 3,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -3976,8 +4886,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -4030,12 +4940,12 @@
           "price": 2.0
         }
       ],
-      "place": 31
+      "place": 38
     },
     {
       "name": "Mikhail Dudoladov",
       "points": 42,
-      "alive": 3,
+      "alive": 2,
       "cost": 270.8,
       "rating": true,
       "paid": false,
@@ -4099,8 +5009,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -4160,13 +5070,13 @@
           "price": 5.3
         }
       ],
-      "place": 32
+      "place": 39
     },
     {
-      "name": "Михаил Дружинин",
+      "name": "Василий Сычёв",
       "points": 42,
-      "alive": 5,
-      "cost": 274.0,
+      "alive": 1,
+      "cost": 274.9,
       "rating": true,
       "paid": false,
       "players": [
@@ -4178,134 +5088,11 @@
           "price": 41.1
         },
         {
-          "name": "Gian van Veen",
+          "name": "Michael van Gerwen",
           "points": 3,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 38.8
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Ross Smith",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 25.9
-        },
-        {
-          "name": "Kevin Doets",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 24.0
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "Stephen Bunting",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.8
-        },
-        {
-          "name": "Rob Cross",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 16.0
-        },
-        {
-          "name": "Ryan Joyce",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 13.4
-        },
-        {
-          "name": "Lihao Wen",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.3
-        },
-        {
-          "name": "Dawid Herberg",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.2
-        },
-        {
-          "name": "Fred Krueger",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.2
-        },
-        {
-          "name": "Jesus Salate",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.2
-        },
-        {
-          "name": "Christian Kist",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.1
-        },
-        {
-          "name": "Owen Bates",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.1
-        },
-        {
-          "name": "Jose Marques",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.0
-        }
-      ],
-      "place": 33
-    },
-    {
-      "name": "Александр Сидоркин",
-      "points": 42,
-      "alive": 4,
-      "cost": 274.7,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Littler",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 50.0
+          "price": 36.7
         },
         {
           "name": "Nathan Aspinall",
@@ -4323,17 +5110,24 @@
         },
         {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
         },
         {
-          "name": "Jermaine Wattimena",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.0
+          "name": "James Wade",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 22.5
+        },
+        {
+          "name": "Luke Woodhouse",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 20.7
         },
         {
           "name": "Niels Zonneveld",
@@ -4343,60 +5137,46 @@
           "price": 18.1
         },
         {
-          "name": "Dirk van Duijvenbode",
+          "name": "Jeffrey de Graaf",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 16.5
+          "price": 10.1
         },
         {
-          "name": "Damon Heta",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.4
-        },
-        {
-          "name": "Niko Springer",
+          "name": "Scott Williams",
           "points": 3,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 15.0
+          "price": 8.5
         },
         {
-          "name": "Kim Huybrechts",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 13.3
-        },
-        {
-          "name": "Tom Sykes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.2
-        },
-        {
-          "name": "Sebastian Bialecki",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.8
-        },
-        {
-          "name": "Rob Owen",
+          "name": "Ricky Evans",
           "points": 1,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 8.0
-        },
-        {
-          "name": "Brody Klinge",
-          "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 7.5
+          "price": 7.6
+        },
+        {
+          "name": "Connor Scutt",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.3
+        },
+        {
+          "name": "Bradley Brooks",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.0
+        },
+        {
+          "name": "Ian White",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.7
         },
         {
           "name": "Beau Greaves",
@@ -4406,26 +5186,26 @@
           "price": 6.0
         },
         {
-          "name": "Fallon Sherrock",
+          "name": "Peter Wright",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 3.5
+          "price": 4.0
         },
         {
-          "name": "Mario Vandenbogaerde",
-          "points": 0,
+          "name": "Cor Dekker",
+          "points": 6,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 2.6
+          "price": 2.8
         }
       ],
-      "place": 34
+      "place": 40
     },
     {
       "name": "Андрей Малышев",
       "points": 42,
-      "alive": 2,
+      "alive": 1,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -4489,8 +5269,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -4550,12 +5330,12 @@
           "price": 4.0
         }
       ],
-      "place": 35
+      "place": 41
     },
     {
       "name": "Андрей Пасечный",
       "points": 42,
-      "alive": 3,
+      "alive": 2,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -4605,8 +5385,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -4680,7 +5460,7 @@
           "price": 2.3
         }
       ],
-      "place": 36
+      "place": 42
     },
     {
       "name": "Сергей Рыбкин",
@@ -4810,137 +5590,7 @@
           "price": 2.1
         }
       ],
-      "place": 37
-    },
-    {
-      "name": "Фаниль Фатыхов",
-      "points": 41,
-      "alive": 4,
-      "cost": 273.4,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Humphries",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 44.5
-        },
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Kevin Doets",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 24.0
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "Luke Woodhouse",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 20.7
-        },
-        {
-          "name": "Josh Rock",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.2
-        },
-        {
-          "name": "Rob Cross",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 16.0
-        },
-        {
-          "name": "Krzysztof Ratajski",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.1
-        },
-        {
-          "name": "Tommy Morris",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 13.6
-        },
-        {
-          "name": "Charlie Manby",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.7
-        },
-        {
-          "name": "Cristo Reyes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.0
-        },
-        {
-          "name": "Dave Chisnall",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 9.4
-        },
-        {
-          "name": "Mickey Mansell",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.9
-        },
-        {
-          "name": "Ritchie Edhouse",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.7
-        },
-        {
-          "name": "Jeffrey de Zwaan",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.4
-        },
-        {
-          "name": "Nitin Kumar",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.4
-        },
-        {
-          "name": "Lok Yin Lee",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.3
-        }
-      ],
-      "place": 38
+      "place": 43
     },
     {
       "name": "Дмитрий Тулаев",
@@ -5070,137 +5720,7 @@
           "price": 2.1
         }
       ],
-      "place": 39
-    },
-    {
-      "name": "Диана Михайлова",
-      "points": 40,
-      "alive": 4,
-      "cost": 273.9,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Humphries",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 44.5
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Stephen Bunting",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.8
-        },
-        {
-          "name": "Niels Zonneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.1
-        },
-        {
-          "name": "Krzysztof Ratajski",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.1
-        },
-        {
-          "name": "Niko Springer",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.0
-        },
-        {
-          "name": "Ryan Joyce",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 13.4
-        },
-        {
-          "name": "Henry Coates",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.4
-        },
-        {
-          "name": "Joe Cullen",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 9.5
-        },
-        {
-          "name": "Connor Scutt",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.3
-        },
-        {
-          "name": "Darryl Pilgrim",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.5
-        },
-        {
-          "name": "Man Lok Leung",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.1
-        },
-        {
-          "name": "Greg Ritchie",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 4.6
-        },
-        {
-          "name": "Kam Weng Cheng",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.2
-        }
-      ],
-      "place": 40
+      "place": 44
     },
     {
       "name": "Александр Громов",
@@ -5330,7 +5850,137 @@
           "price": 2.3
         }
       ],
-      "place": 41
+      "place": 45
+    },
+    {
+      "name": "Артём Кондратов",
+      "points": 40,
+      "alive": 2,
+      "cost": 274.7,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Gian van Veen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 38.8
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Ryan Searle",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.7
+        },
+        {
+          "name": "Rob Cross",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 16.0
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Karel Sedlacek",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 11.3
+        },
+        {
+          "name": "Justin Hood",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.9
+        },
+        {
+          "name": "Sebastian Bialecki",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.8
+        },
+        {
+          "name": "Jeffrey de Graaf",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.1
+        },
+        {
+          "name": "Cristo Reyes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.0
+        },
+        {
+          "name": "Michael Smith",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 9.6
+        },
+        {
+          "name": "Mickey Mansell",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.9
+        },
+        {
+          "name": "Paolo Nebrida",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.4
+        },
+        {
+          "name": "Beau Greaves",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.0
+        }
+      ],
+      "place": 46
     },
     {
       "name": "Владимир Еременко",
@@ -5460,12 +6110,12 @@
           "price": 2.8
         }
       ],
-      "place": 42
+      "place": 47
     },
     {
-      "name": "Никита Осинний",
+      "name": "Леонид Бурнашов",
       "points": 40,
-      "alive": 3,
+      "alive": 2,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -5485,18 +6135,18 @@
           "price": 41.1
         },
         {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
+        },
+        {
+          "name": "James Wade",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 22.5
         },
         {
           "name": "Martin Schindler",
@@ -5506,91 +6156,91 @@
           "price": 21.3
         },
         {
-          "name": "Jermaine Wattimena",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.0
+          "name": "Josh Rock",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.2
         },
         {
-          "name": "Niels Zonneveld",
+          "name": "Gabriel Clemens",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.1
+        },
+        {
+          "name": "Karel Sedlacek",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 11.3
+        },
+        {
+          "name": "Justin Hood",
           "points": 3,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 18.1
+          "price": 10.9
         },
         {
-          "name": "Damon Heta",
+          "name": "Jeffrey de Graaf",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 15.4
+          "price": 10.1
         },
         {
-          "name": "Tom Sykes",
+          "name": "Cristo Reyes",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 12.2
+          "price": 10.0
         },
         {
-          "name": "Henry Coates",
+          "name": "Michael Smith",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 10.4
+          "price": 9.6
         },
         {
-          "name": "Lukas Wenig",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.1
-        },
-        {
-          "name": "Bradley Brooks",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.0
-        },
-        {
-          "name": "Richard Veenstra",
+          "name": "Mike De Decker",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 6.7
+          "price": 8.2
         },
         {
-          "name": "Daniel Klose",
+          "name": "Ricky Evans",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.6
+        },
+        {
+          "name": "Keane Barry",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.8
+        },
+        {
+          "name": "Kaya Baysal",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 4.5
+          "price": 6.2
         },
         {
-          "name": "Jack Drayton",
+          "name": "Ritchie Edhouse",
           "points": 3,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 3.6
-        },
-        {
-          "name": "Fallon Sherrock",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.5
-        },
-        {
-          "name": "Lisa Ashton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.3
+          "price": 5.7
         }
       ],
-      "place": 43
+      "place": 48
     },
     {
       "name": "Сергей Шорин",
@@ -5720,13 +6370,13 @@
           "price": 2.5
         }
       ],
-      "place": 44
+      "place": 49
     },
     {
-      "name": "Рустем Валеев",
+      "name": "Сергей Шамин",
       "points": 39,
       "alive": 1,
-      "cost": 274.6,
+      "cost": 268.6,
       "rating": true,
       "paid": false,
       "players": [
@@ -5753,17 +6403,17 @@
         },
         {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
         },
         {
-          "name": "Martin Schindler",
-          "points": 6,
+          "name": "James Wade",
+          "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 21.3
+          "price": 22.5
         },
         {
           "name": "Niels Zonneveld",
@@ -5773,46 +6423,39 @@
           "price": 18.1
         },
         {
-          "name": "Damon Heta",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.4
-        },
-        {
-          "name": "Tom Sykes",
+          "name": "Chris Dobey",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 12.2
+          "price": 16.6
         },
         {
-          "name": "Gabriel Clemens",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.1
-        },
-        {
-          "name": "Charlie Manby",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.7
-        },
-        {
-          "name": "Justin Hood",
+          "name": "Niko Springer",
           "points": 3,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 10.9
+          "price": 15.0
         },
         {
-          "name": "Michael Smith",
+          "name": "William O'Connor",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 9.6
+          "price": 12.8
+        },
+        {
+          "name": "Karel Sedlacek",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 11.3
+        },
+        {
+          "name": "Sebastian Bialecki",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.8
         },
         {
           "name": "Scott Williams",
@@ -5822,18 +6465,11 @@
           "price": 8.5
         },
         {
-          "name": "Raymond van Barneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.1
-        },
-        {
-          "name": "Ricky Evans",
+          "name": "Bradley Brooks",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 7.6
+          "price": 7.0
         },
         {
           "name": "Beau Greaves",
@@ -5843,40 +6479,68 @@
           "price": 6.0
         },
         {
-          "name": "Fallon Sherrock",
+          "name": "Cameron Crabtree",
+          "points": 6,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.3
+        },
+        {
+          "name": "Jimmy van Schie",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 3.5
-        }
-      ],
-      "place": 45
-    },
-    {
-      "name": "Кристина Полянская",
-      "points": 38,
-      "alive": 3,
-      "cost": 271.4,
-      "rating": true,
-      "paid": true,
-      "players": [
-        {
-          "name": "Luke Humphries",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 44.5
+          "price": 3.0
         },
         {
-          "name": "Kevin Doets",
-          "points": 3,
+          "name": "Christian Kist",
+          "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 24.0
+          "price": 2.1
+        }
+      ],
+      "place": 50
+    },
+    {
+      "name": "Иван Филатов",
+      "points": 38,
+      "alive": 2,
+      "cost": 275.0,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Littler",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 50.0
+        },
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
         },
         {
           "name": "Gary Anderson",
-          "points": 6,
+          "points": 11,
           "status": "В ИГРЕ",
           "alive": true,
           "price": 23.4
@@ -5896,60 +6560,25 @@
           "price": 21.3
         },
         {
-          "name": "Jermaine Wattimena",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 20.0
-        },
-        {
-          "name": "Danny Noppert",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.9
-        },
-        {
-          "name": "Niels Zonneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.1
-        },
-        {
-          "name": "Dirk van Duijvenbode",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.5
-        },
-        {
-          "name": "Charlie Manby",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.7
-        },
-        {
-          "name": "Jeffrey de Graaf",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.1
-        },
-        {
-          "name": "Cristo Reyes",
+          "name": "Tommy Morris",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 10.0
+          "price": 13.6
         },
         {
-          "name": "Ricardo Pietreczko",
+          "name": "Joe Cullen",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 9.0
+          "price": 9.5
+        },
+        {
+          "name": "Mike De Decker",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 8.2
         },
         {
           "name": "Ricky Evans",
@@ -5959,33 +6588,54 @@
           "price": 7.6
         },
         {
-          "name": "Keane Barry",
-          "points": 1,
+          "name": "Beau Greaves",
+          "points": 6,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 6.8
+          "price": 6.0
         },
         {
-          "name": "Motomu Sakai",
+          "name": "Madars Razma",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 3.6
+          "price": 5.9
         },
         {
-          "name": "Nitin Kumar",
+          "name": "Haruki Muramatsu",
           "points": 1,
           "status": "ВЫБЫЛ",
           "alive": false,
-          "price": 3.4
+          "price": 3.3
+        },
+        {
+          "name": "Gemma Hayter",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.4
+        },
+        {
+          "name": "Vicky Pruim",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.4
+        },
+        {
+          "name": "Lisa Ashton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.3
         }
       ],
-      "place": 46
+      "place": 51
     },
     {
       "name": "Иван Егоров",
       "points": 37,
-      "alive": 4,
+      "alive": 3,
       "cost": 271.2,
       "rating": true,
       "paid": false,
@@ -6056,8 +6706,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -6110,7 +6760,7 @@
           "price": 7.6
         }
       ],
-      "place": 47
+      "place": 52
     },
     {
       "name": "Владислав Желудев",
@@ -6240,137 +6890,7 @@
           "price": 2.3
         }
       ],
-      "place": 48
-    },
-    {
-      "name": "Василий Сычёв",
-      "points": 37,
-      "alive": 1,
-      "cost": 274.9,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Michael van Gerwen",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 36.7
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Kevin Doets",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 24.0
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Luke Woodhouse",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 20.7
-        },
-        {
-          "name": "Niels Zonneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.1
-        },
-        {
-          "name": "Jeffrey de Graaf",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.1
-        },
-        {
-          "name": "Scott Williams",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.5
-        },
-        {
-          "name": "Ricky Evans",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.6
-        },
-        {
-          "name": "Connor Scutt",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.3
-        },
-        {
-          "name": "Bradley Brooks",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.0
-        },
-        {
-          "name": "Ian White",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.7
-        },
-        {
-          "name": "Beau Greaves",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.0
-        },
-        {
-          "name": "Peter Wright",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 4.0
-        },
-        {
-          "name": "Cor Dekker",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.8
-        }
-      ],
-      "place": 49
+      "place": 53
     },
     {
       "name": "Александр Жмарёв",
@@ -6500,7 +7020,7 @@
           "price": 3.7
         }
       ],
-      "place": 50
+      "place": 54
     },
     {
       "name": "Светлана Жиделева",
@@ -6630,7 +7150,7 @@
           "price": 2.3
         }
       ],
-      "place": 51
+      "place": 55
     },
     {
       "name": "Николай Нарышкин",
@@ -6760,142 +7280,12 @@
           "price": 2.3
         }
       ],
-      "place": 52
-    },
-    {
-      "name": "Артём Кондратов",
-      "points": 35,
-      "alive": 2,
-      "cost": 274.7,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Gian van Veen",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 38.8
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "Ryan Searle",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.7
-        },
-        {
-          "name": "Rob Cross",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 16.0
-        },
-        {
-          "name": "Damon Heta",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.4
-        },
-        {
-          "name": "Tom Sykes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.2
-        },
-        {
-          "name": "Karel Sedlacek",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.3
-        },
-        {
-          "name": "Justin Hood",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.9
-        },
-        {
-          "name": "Sebastian Bialecki",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.8
-        },
-        {
-          "name": "Jeffrey de Graaf",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.1
-        },
-        {
-          "name": "Cristo Reyes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.0
-        },
-        {
-          "name": "Michael Smith",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 9.6
-        },
-        {
-          "name": "Mickey Mansell",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.9
-        },
-        {
-          "name": "Paolo Nebrida",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.4
-        },
-        {
-          "name": "Beau Greaves",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.0
-        }
-      ],
-      "place": 53
+      "place": 56
     },
     {
       "name": "Егор Дроботов",
       "points": 35,
-      "alive": 3,
+      "alive": 2,
       "cost": 274.7,
       "rating": true,
       "paid": false,
@@ -6959,8 +7349,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -7020,267 +7410,7 @@
           "price": 2.0
         }
       ],
-      "place": 54
-    },
-    {
-      "name": "Леонид Бурнашов",
-      "points": 35,
-      "alive": 2,
-      "cost": 275.0,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Littler",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 50.0
-        },
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Martin Schindler",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 21.3
-        },
-        {
-          "name": "Josh Rock",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.2
-        },
-        {
-          "name": "Gabriel Clemens",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.1
-        },
-        {
-          "name": "Karel Sedlacek",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.3
-        },
-        {
-          "name": "Justin Hood",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.9
-        },
-        {
-          "name": "Jeffrey de Graaf",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.1
-        },
-        {
-          "name": "Cristo Reyes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.0
-        },
-        {
-          "name": "Michael Smith",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 9.6
-        },
-        {
-          "name": "Mike De Decker",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.2
-        },
-        {
-          "name": "Ricky Evans",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.6
-        },
-        {
-          "name": "Keane Barry",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.8
-        },
-        {
-          "name": "Kaya Baysal",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.2
-        },
-        {
-          "name": "Ritchie Edhouse",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.7
-        }
-      ],
-      "place": 55
-    },
-    {
-      "name": "Сергей Шамин",
-      "points": 34,
-      "alive": 1,
-      "cost": 268.6,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Michael van Gerwen",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 36.7
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Niels Zonneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.1
-        },
-        {
-          "name": "Chris Dobey",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.6
-        },
-        {
-          "name": "Niko Springer",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.0
-        },
-        {
-          "name": "William O'Connor",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.8
-        },
-        {
-          "name": "Karel Sedlacek",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 11.3
-        },
-        {
-          "name": "Sebastian Bialecki",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.8
-        },
-        {
-          "name": "Scott Williams",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.5
-        },
-        {
-          "name": "Bradley Brooks",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.0
-        },
-        {
-          "name": "Beau Greaves",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.0
-        },
-        {
-          "name": "Cameron Crabtree",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.3
-        },
-        {
-          "name": "Jimmy van Schie",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.0
-        },
-        {
-          "name": "Christian Kist",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.1
-        }
-      ],
-      "place": 56
+      "place": 57
     },
     {
       "name": "Иван Кривич",
@@ -7410,7 +7540,7 @@
           "price": 2.1
         }
       ],
-      "place": 57
+      "place": 58
     },
     {
       "name": "Валерий Соболевский",
@@ -7540,7 +7670,7 @@
           "price": 3.6
         }
       ],
-      "place": 58
+      "place": 59
     },
     {
       "name": "Фёдор Мороз",
@@ -7670,7 +7800,7 @@
           "price": 3.2
         }
       ],
-      "place": 59
+      "place": 60
     },
     {
       "name": "Александр Вьюгин",
@@ -7794,136 +7924,6 @@
         },
         {
           "name": "Lihao Wen",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.3
-        }
-      ],
-      "place": 60
-    },
-    {
-      "name": "Иван Филатов",
-      "points": 33,
-      "alive": 2,
-      "cost": 275.0,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Littler",
-          "points": 11,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 50.0
-        },
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Martin Schindler",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 21.3
-        },
-        {
-          "name": "Tommy Morris",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 13.6
-        },
-        {
-          "name": "Joe Cullen",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 9.5
-        },
-        {
-          "name": "Mike De Decker",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 8.2
-        },
-        {
-          "name": "Ricky Evans",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.6
-        },
-        {
-          "name": "Beau Greaves",
-          "points": 6,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.0
-        },
-        {
-          "name": "Madars Razma",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.9
-        },
-        {
-          "name": "Haruki Muramatsu",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.3
-        },
-        {
-          "name": "Gemma Hayter",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.4
-        },
-        {
-          "name": "Vicky Pruim",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.4
-        },
-        {
-          "name": "Lisa Ashton",
           "points": 0,
           "status": "ВЫБЫЛ",
           "alive": false,
@@ -8975,7 +8975,7 @@
     {
       "name": "Александр Кирюшкин",
       "points": 30,
-      "alive": 2,
+      "alive": 1,
       "cost": 274.2,
       "rating": true,
       "paid": true,
@@ -9060,8 +9060,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -9101,6 +9101,136 @@
         }
       ],
       "place": 70
+    },
+    {
+      "name": "Рустам Якупов",
+      "points": 30,
+      "alive": 2,
+      "cost": 274.5,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Luke Humphries",
+          "points": 6,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 44.5
+        },
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Kevin Doets",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 24.0
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "Niels Zonneveld",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.1
+        },
+        {
+          "name": "Cameron Menzies",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.8
+        },
+        {
+          "name": "Damon Heta",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.4
+        },
+        {
+          "name": "Krzysztof Ratajski",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 15.1
+        },
+        {
+          "name": "Jeffrey de Zwaan",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 5.4
+        },
+        {
+          "name": "Leon Weber",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.1
+        },
+        {
+          "name": "Joe Hunt",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.0
+        },
+        {
+          "name": "Raymond Smith",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.6
+        },
+        {
+          "name": "Brayden Hall",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.5
+        },
+        {
+          "name": "Jamai van den Herik",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.5
+        },
+        {
+          "name": "Rudie van Staden",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.5
+        }
+      ],
+      "place": 71
     },
     {
       "name": "Егор Королев",
@@ -9230,7 +9360,7 @@
           "price": 3.3
         }
       ],
-      "place": 71
+      "place": 72
     },
     {
       "name": "Максим Редькин",
@@ -9360,7 +9490,7 @@
           "price": 6.8
         }
       ],
-      "place": 72
+      "place": 73
     },
     {
       "name": "Андрей Колесниченко",
@@ -9490,7 +9620,7 @@
           "price": 2.5
         }
       ],
-      "place": 73
+      "place": 74
     },
     {
       "name": "Максим Алдошин",
@@ -9620,12 +9750,12 @@
           "price": 2.6
         }
       ],
-      "place": 74
+      "place": 75
     },
     {
       "name": "Вадим Тухто",
       "points": 28,
-      "alive": 2,
+      "alive": 1,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -9689,8 +9819,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -9750,7 +9880,7 @@
           "price": 2.4
         }
       ],
-      "place": 75
+      "place": 76
     },
     {
       "name": "Рома Придачин",
@@ -9878,136 +10008,6 @@
           "status": "ВЫБЫЛ",
           "alive": false,
           "price": 2.2
-        }
-      ],
-      "place": 76
-    },
-    {
-      "name": "Рустам Якупов",
-      "points": 25,
-      "alive": 2,
-      "cost": 274.5,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Luke Humphries",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 44.5
-        },
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Kevin Doets",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 24.0
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "Niels Zonneveld",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.1
-        },
-        {
-          "name": "Cameron Menzies",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.8
-        },
-        {
-          "name": "Damon Heta",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.4
-        },
-        {
-          "name": "Krzysztof Ratajski",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 15.1
-        },
-        {
-          "name": "Jeffrey de Zwaan",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 5.4
-        },
-        {
-          "name": "Leon Weber",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.1
-        },
-        {
-          "name": "Joe Hunt",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.0
-        },
-        {
-          "name": "Raymond Smith",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.6
-        },
-        {
-          "name": "Brayden Hall",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.5
-        },
-        {
-          "name": "Jamai van den Herik",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.5
-        },
-        {
-          "name": "Rudie van Staden",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.5
         }
       ],
       "place": 77
@@ -10535,7 +10535,7 @@
     {
       "name": "Юрий Поршнев",
       "points": 23,
-      "alive": 2,
+      "alive": 1,
       "cost": 275.0,
       "rating": true,
       "paid": false,
@@ -10606,8 +10606,8 @@
         {
           "name": "Daryl Gurney",
           "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
+          "status": "ВЫБЫЛ",
+          "alive": false,
           "price": 12.0
         },
         {
@@ -11053,6 +11053,136 @@
       "place": 85
     },
     {
+      "name": "Андрей Асямолов",
+      "points": 20,
+      "alive": 1,
+      "cost": 275.0,
+      "rating": true,
+      "paid": false,
+      "players": [
+        {
+          "name": "Gerwyn Price",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 41.1
+        },
+        {
+          "name": "Gian van Veen",
+          "points": 3,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 38.8
+        },
+        {
+          "name": "Nathan Aspinall",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 28.4
+        },
+        {
+          "name": "Jonny Clayton",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 27.1
+        },
+        {
+          "name": "Gary Anderson",
+          "points": 11,
+          "status": "В ИГРЕ",
+          "alive": true,
+          "price": 23.4
+        },
+        {
+          "name": "James Wade",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 22.5
+        },
+        {
+          "name": "Danny Noppert",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 18.9
+        },
+        {
+          "name": "Ryan Searle",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 16.7
+        },
+        {
+          "name": "Tom Sykes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 12.2
+        },
+        {
+          "name": "Jeffrey de Graaf",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.1
+        },
+        {
+          "name": "Cristo Reyes",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 10.0
+        },
+        {
+          "name": "Bradley Brooks",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 7.0
+        },
+        {
+          "name": "Keane Barry",
+          "points": 1,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 6.8
+        },
+        {
+          "name": "Motomu Sakai",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.6
+        },
+        {
+          "name": "Leon Weber",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 3.1
+        },
+        {
+          "name": "Jim Long",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.7
+        },
+        {
+          "name": "Mario Vandenbogaerde",
+          "points": 0,
+          "status": "ВЫБЫЛ",
+          "alive": false,
+          "price": 2.6
+        }
+      ],
+      "place": 86
+    },
+    {
       "name": "Vladislav Lyapunov",
       "points": 19,
       "alive": 1,
@@ -11180,7 +11310,7 @@
           "price": 2.6
         }
       ],
-      "place": 86
+      "place": 87
     },
     {
       "name": "Bruce Wayne",
@@ -11310,136 +11440,6 @@
           "price": 2.0
         }
       ],
-      "place": 87
-    },
-    {
-      "name": "Андрей Асямолов",
-      "points": 15,
-      "alive": 1,
-      "cost": 275.0,
-      "rating": true,
-      "paid": false,
-      "players": [
-        {
-          "name": "Gerwyn Price",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 41.1
-        },
-        {
-          "name": "Gian van Veen",
-          "points": 3,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 38.8
-        },
-        {
-          "name": "Nathan Aspinall",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 28.4
-        },
-        {
-          "name": "Jonny Clayton",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 27.1
-        },
-        {
-          "name": "Gary Anderson",
-          "points": 6,
-          "status": "В ИГРЕ",
-          "alive": true,
-          "price": 23.4
-        },
-        {
-          "name": "James Wade",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 22.5
-        },
-        {
-          "name": "Danny Noppert",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 18.9
-        },
-        {
-          "name": "Ryan Searle",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 16.7
-        },
-        {
-          "name": "Tom Sykes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 12.2
-        },
-        {
-          "name": "Jeffrey de Graaf",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.1
-        },
-        {
-          "name": "Cristo Reyes",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 10.0
-        },
-        {
-          "name": "Bradley Brooks",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 7.0
-        },
-        {
-          "name": "Keane Barry",
-          "points": 1,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 6.8
-        },
-        {
-          "name": "Motomu Sakai",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.6
-        },
-        {
-          "name": "Leon Weber",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 3.1
-        },
-        {
-          "name": "Jim Long",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.7
-        },
-        {
-          "name": "Mario Vandenbogaerde",
-          "points": 0,
-          "status": "ВЫБЫЛ",
-          "alive": false,
-          "price": 2.6
-        }
-      ],
       "place": 88
     }
   ],
@@ -11448,6 +11448,12 @@
       "winner": "Alan Soutar",
       "loser": "Cameron Crabtree",
       "score": "4-3",
+      "round": 4
+    },
+    {
+      "winner": "Gary Anderson",
+      "loser": "Daryl Gurney",
+      "score": "4-0",
       "round": 4
     },
     {
@@ -11509,15 +11515,9 @@
       "loser": "Justin Hood",
       "score": "4-1",
       "round": 3
-    },
-    {
-      "winner": "Daryl Gurney",
-      "loser": "Gian van Veen",
-      "score": "4-3",
-      "round": 3
     }
   ],
-  "matches_count": 116,
+  "matches_count": 117,
   "site_title": "Fantasy PDC World Darts Championship 2027",
   "refresh_seconds": 60,
   "source_url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
