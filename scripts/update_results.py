@@ -569,7 +569,13 @@ def parse_world_championship_split_brackets(
                 # real opponents absent from every fantasy roster as well.
                 # Wikipedia uses Cam Crabtree; the Fantasy roster uses Cameron
                 # Crabtree. Match the exact alias to the stored roster name.
-                aliases = {"cam crabtree": "cameron crabtree", "cameron crabtree": "cam crabtree"}
+                aliases = {
+                    "cam crabtree": "cameron crabtree",
+                    "cameron crabtree": "cam crabtree",
+                    # Wikipedia uses his full name, fantasy rosters use Rob.
+                    "robert owen": "rob owen",
+                    "rob owen": "robert owen",
+                }
                 a, b = [players.get(normalize_name(t), players.get(aliases.get(normalize_name(t), ""), t)) for t in teams]
                 if normalize_name(a) == normalize_name(b):
                     continue
